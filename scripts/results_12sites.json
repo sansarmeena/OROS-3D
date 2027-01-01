@@ -1,0 +1,2152 @@
+{
+ "about": "Steep cells (slope >= 30 degrees), 1 m grid, against terrain from the full-density ground points. Per-site values are means over the fine-tuning seeds; seed_sd is the sample SD of the 12-site mean over seeds 42, 123 and 777. OROS-JEPA uses the 3D-JEPA, prototype and terrain losses, OROS-Proto only the prototype loss; 24 and 8 are pretraining epochs on the 3,203 km2 corpus. Each score is one inference pass with an unseeded point order.",
+ "site_codes": {
+  "CH_Bernese_Oberland_C1": "Obwalden (CH)",
+  "CH_Graubuenden_South_C1": "Graubünden 1 (CH)",
+  "CH_Graubuenden_South_C2": "Graubünden 2 (CH)",
+  "DE_NRW_OpenGeodata_EXT": "Lower Rhine (DE)",
+  "DE_Saxony_GeoSN_EXT": "Saxony (DE)",
+  "FR_Corse_Mountains_EXT": "Corsica (FR)",
+  "FR_Pyrenees_East_Ariege_EXT": "French Pyrenees (FR)",
+  "OT_NewZealand_Alpine_Kaikoura_EXT": "New Zealand (NZ)",
+  "PL_GUGiK_Carpathians_EXT": "Upper Silesia (PL)",
+  "SI_JulianAlps_GURS_C1": "Borovnica (SI)",
+  "SI_JulianAlps_GURS_C2": "Ivančna Gorica (SI)",
+  "SI_JulianAlps_GURS_C3": "Moravče (SI)"
+ },
+ "models": {
+  "OROS-JEPA-24, sparse-augmented fine-tuning": {
+   "seeds": 3,
+   "points_per_s_native": 904068,
+   "points_per_s_native_with_raster": 665154,
+   "peak_gpu_memory_mb": 1151.4,
+   "native": {
+    "steep_rmse_cm": {
+     "mean": 12.76778,
+     "seed_sd": 3.3898,
+     "site_median": 10.4995,
+     "per_site": {
+      "Obwalden (CH)": 3.524,
+      "Graubünden 1 (CH)": 3.937,
+      "Graubünden 2 (CH)": 7.96,
+      "Lower Rhine (DE)": 13.039,
+      "Saxony (DE)": 23.45567,
+      "Corsica (FR)": 29.71967,
+      "French Pyrenees (FR)": 29.87067,
+      "New Zealand (NZ)": 14.695,
+      "Upper Silesia (PL)": 4.40733,
+      "Borovnica (SI)": 14.79867,
+      "Ivančna Gorica (SI)": 2.594,
+      "Moravče (SI)": 5.21233
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 90.79411,
+     "seed_sd": 0.22329,
+     "site_median": 95.49417,
+     "per_site": {
+      "Obwalden (CH)": 95.64233,
+      "Graubünden 1 (CH)": 95.346,
+      "Graubünden 2 (CH)": 95.851,
+      "Lower Rhine (DE)": 84.66767,
+      "Saxony (DE)": 90.426,
+      "Corsica (FR)": 82.574,
+      "French Pyrenees (FR)": 89.89467,
+      "New Zealand (NZ)": 67.19833,
+      "Upper Silesia (PL)": 95.86267,
+      "Borovnica (SI)": 97.225,
+      "Ivančna Gorica (SI)": 97.63633,
+      "Moravče (SI)": 97.20533
+     }
+    }
+   },
+   "8 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 21.42489,
+     "seed_sd": 0.94698,
+     "site_median": 15.29833,
+     "per_site": {
+      "Obwalden (CH)": 12.466,
+      "Graubünden 1 (CH)": 7.63967,
+      "Graubünden 2 (CH)": 21.214,
+      "Lower Rhine (DE)": 11.15533,
+      "Saxony (DE)": 36.606,
+      "Corsica (FR)": 41.066,
+      "French Pyrenees (FR)": 55.77,
+      "New Zealand (NZ)": 14.006,
+      "Upper Silesia (PL)": 9.19167,
+      "Borovnica (SI)": 22.669,
+      "Ivančna Gorica (SI)": 8.72433,
+      "Moravče (SI)": 16.59067
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 90.28025,
+     "seed_sd": 0.09886,
+     "site_median": 94.6355,
+     "per_site": {
+      "Obwalden (CH)": 95.831,
+      "Graubünden 1 (CH)": 95.355,
+      "Graubünden 2 (CH)": 95.53867,
+      "Lower Rhine (DE)": 83.41933,
+      "Saxony (DE)": 90.08933,
+      "Corsica (FR)": 83.69633,
+      "French Pyrenees (FR)": 88.652,
+      "New Zealand (NZ)": 67.234,
+      "Upper Silesia (PL)": 93.916,
+      "Borovnica (SI)": 96.85367,
+      "Ivančna Gorica (SI)": 96.03967,
+      "Moravče (SI)": 96.738
+     }
+    }
+   },
+   "4 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 31.755,
+     "seed_sd": 0.50462,
+     "site_median": 27.53183,
+     "per_site": {
+      "Obwalden (CH)": 22.59167,
+      "Graubünden 1 (CH)": 14.898,
+      "Graubünden 2 (CH)": 32.94767,
+      "Lower Rhine (DE)": 26.81833,
+      "Saxony (DE)": 50.28033,
+      "Corsica (FR)": 54.33833,
+      "French Pyrenees (FR)": 70.31267,
+      "New Zealand (NZ)": 22.53133,
+      "Upper Silesia (PL)": 14.875,
+      "Borovnica (SI)": 29.37267,
+      "Ivančna Gorica (SI)": 13.84867,
+      "Moravče (SI)": 28.24533
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 89.55478,
+     "seed_sd": 0.10875,
+     "site_median": 94.15383,
+     "per_site": {
+      "Obwalden (CH)": 95.21367,
+      "Graubünden 1 (CH)": 95.4,
+      "Graubünden 2 (CH)": 95.461,
+      "Lower Rhine (DE)": 79.734,
+      "Saxony (DE)": 90.49233,
+      "Corsica (FR)": 83.423,
+      "French Pyrenees (FR)": 86.82367,
+      "New Zealand (NZ)": 66.03033,
+      "Upper Silesia (PL)": 93.094,
+      "Borovnica (SI)": 96.813,
+      "Ivančna Gorica (SI)": 95.57533,
+      "Moravče (SI)": 96.597
+     }
+    }
+   }
+  },
+  "OROS-JEPA-24, standard fine-tuning": {
+   "seeds": 3,
+   "points_per_s_native": 893547,
+   "points_per_s_native_with_raster": 660253,
+   "peak_gpu_memory_mb": 1151.4,
+   "native": {
+    "steep_rmse_cm": {
+     "mean": 13.16283,
+     "seed_sd": 0.90125,
+     "site_median": 6.98517,
+     "per_site": {
+      "Obwalden (CH)": 3.273,
+      "Graubünden 1 (CH)": 4.25833,
+      "Graubünden 2 (CH)": 8.67033,
+      "Lower Rhine (DE)": 11.215,
+      "Saxony (DE)": 38.998,
+      "Corsica (FR)": 32.957,
+      "French Pyrenees (FR)": 23.794,
+      "New Zealand (NZ)": 17.92067,
+      "Upper Silesia (PL)": 4.392,
+      "Borovnica (SI)": 5.3,
+      "Ivančna Gorica (SI)": 2.60967,
+      "Moravče (SI)": 4.566
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 90.66392,
+     "seed_sd": 0.05264,
+     "site_median": 95.47317,
+     "per_site": {
+      "Obwalden (CH)": 95.677,
+      "Graubünden 1 (CH)": 95.26933,
+      "Graubünden 2 (CH)": 95.811,
+      "Lower Rhine (DE)": 83.601,
+      "Saxony (DE)": 89.82867,
+      "Corsica (FR)": 82.02,
+      "French Pyrenees (FR)": 90.20467,
+      "New Zealand (NZ)": 66.99567,
+      "Upper Silesia (PL)": 95.90467,
+      "Borovnica (SI)": 97.484,
+      "Ivančna Gorica (SI)": 97.96333,
+      "Moravče (SI)": 97.20767
+     }
+    }
+   },
+   "8 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 22.22275,
+     "seed_sd": 0.58171,
+     "site_median": 15.21567,
+     "per_site": {
+      "Obwalden (CH)": 12.309,
+      "Graubünden 1 (CH)": 7.854,
+      "Graubünden 2 (CH)": 21.231,
+      "Lower Rhine (DE)": 11.35633,
+      "Saxony (DE)": 43.45433,
+      "Corsica (FR)": 40.45933,
+      "French Pyrenees (FR)": 58.639,
+      "New Zealand (NZ)": 14.56033,
+      "Upper Silesia (PL)": 9.335,
+      "Borovnica (SI)": 23.272,
+      "Ivančna Gorica (SI)": 8.33167,
+      "Moravče (SI)": 15.871
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 90.08539,
+     "seed_sd": 0.13582,
+     "site_median": 94.53317,
+     "per_site": {
+      "Obwalden (CH)": 95.762,
+      "Graubünden 1 (CH)": 95.27367,
+      "Graubünden 2 (CH)": 95.50667,
+      "Lower Rhine (DE)": 82.77233,
+      "Saxony (DE)": 89.78633,
+      "Corsica (FR)": 83.55667,
+      "French Pyrenees (FR)": 87.44067,
+      "New Zealand (NZ)": 66.20067,
+      "Upper Silesia (PL)": 93.79267,
+      "Borovnica (SI)": 97.09967,
+      "Ivančna Gorica (SI)": 96.84167,
+      "Moravče (SI)": 96.99167
+     }
+    }
+   },
+   "4 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 32.18247,
+     "seed_sd": 0.92419,
+     "site_median": 23.29517,
+     "per_site": {
+      "Obwalden (CH)": 22.477,
+      "Graubünden 1 (CH)": 15.19633,
+      "Graubünden 2 (CH)": 33.40933,
+      "Lower Rhine (DE)": 22.46533,
+      "Saxony (DE)": 55.81033,
+      "Corsica (FR)": 53.76267,
+      "French Pyrenees (FR)": 77.31767,
+      "New Zealand (NZ)": 22.75033,
+      "Upper Silesia (PL)": 14.80033,
+      "Borovnica (SI)": 31.18067,
+      "Ivančna Gorica (SI)": 13.17967,
+      "Moravče (SI)": 23.84
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 89.18789,
+     "seed_sd": 0.18128,
+     "site_median": 94.1885,
+     "per_site": {
+      "Obwalden (CH)": 95.48433,
+      "Graubünden 1 (CH)": 95.304,
+      "Graubünden 2 (CH)": 95.377,
+      "Lower Rhine (DE)": 78.52733,
+      "Saxony (DE)": 90.59833,
+      "Corsica (FR)": 83.265,
+      "French Pyrenees (FR)": 84.02633,
+      "New Zealand (NZ)": 64.17167,
+      "Upper Silesia (PL)": 93.073,
+      "Borovnica (SI)": 96.81833,
+      "Ivančna Gorica (SI)": 96.85967,
+      "Moravče (SI)": 96.74967
+     }
+    }
+   }
+  },
+  "OROS-JEPA-24, frozen linear probe": {
+   "seeds": 1,
+   "points_per_s_native": 890396,
+   "points_per_s_native_with_raster": 658530,
+   "peak_gpu_memory_mb": 1151.4,
+   "native": {
+    "steep_rmse_cm": {
+     "mean": 12.99358,
+     "seed_sd": null,
+     "site_median": 7.8355,
+     "per_site": {
+      "Obwalden (CH)": 3.608,
+      "Graubünden 1 (CH)": 5.567,
+      "Graubünden 2 (CH)": 9.157,
+      "Lower Rhine (DE)": 16.874,
+      "Saxony (DE)": 26.459,
+      "Corsica (FR)": 34.65,
+      "French Pyrenees (FR)": 32.639,
+      "New Zealand (NZ)": 10.559,
+      "Upper Silesia (PL)": 6.514,
+      "Borovnica (SI)": 4.493,
+      "Ivančna Gorica (SI)": 1.32,
+      "Moravče (SI)": 4.083
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 90.14133,
+     "seed_sd": null,
+     "site_median": 95.2955,
+     "per_site": {
+      "Obwalden (CH)": 95.526,
+      "Graubünden 1 (CH)": 95.073,
+      "Graubünden 2 (CH)": 95.579,
+      "Lower Rhine (DE)": 81.785,
+      "Saxony (DE)": 88.957,
+      "Corsica (FR)": 82.688,
+      "French Pyrenees (FR)": 88.162,
+      "New Zealand (NZ)": 65.177,
+      "Upper Silesia (PL)": 95.518,
+      "Borovnica (SI)": 97.69,
+      "Ivančna Gorica (SI)": 98.176,
+      "Moravče (SI)": 97.365
+     }
+    }
+   },
+   "8 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 22.689,
+     "seed_sd": null,
+     "site_median": 15.4545,
+     "per_site": {
+      "Obwalden (CH)": 13.277,
+      "Graubünden 1 (CH)": 8.882,
+      "Graubünden 2 (CH)": 21.001,
+      "Lower Rhine (DE)": 13.917,
+      "Saxony (DE)": 37.747,
+      "Corsica (FR)": 44.979,
+      "French Pyrenees (FR)": 62.112,
+      "New Zealand (NZ)": 14.822,
+      "Upper Silesia (PL)": 9.256,
+      "Borovnica (SI)": 21.685,
+      "Ivančna Gorica (SI)": 8.503,
+      "Moravče (SI)": 16.087
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 89.65817,
+     "seed_sd": null,
+     "site_median": 94.2815,
+     "per_site": {
+      "Obwalden (CH)": 95.813,
+      "Graubünden 1 (CH)": 95.081,
+      "Graubünden 2 (CH)": 95.195,
+      "Lower Rhine (DE)": 81.988,
+      "Saxony (DE)": 89.303,
+      "Corsica (FR)": 82.794,
+      "French Pyrenees (FR)": 86.001,
+      "New Zealand (NZ)": 65.395,
+      "Upper Silesia (PL)": 93.482,
+      "Borovnica (SI)": 97.229,
+      "Ivančna Gorica (SI)": 96.597,
+      "Moravče (SI)": 97.02
+     }
+    }
+   },
+   "4 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 32.90983,
+     "seed_sd": null,
+     "site_median": 26.9435,
+     "per_site": {
+      "Obwalden (CH)": 21.952,
+      "Graubünden 1 (CH)": 15.861,
+      "Graubünden 2 (CH)": 32.657,
+      "Lower Rhine (DE)": 26.207,
+      "Saxony (DE)": 53.527,
+      "Corsica (FR)": 53.628,
+      "French Pyrenees (FR)": 77.556,
+      "New Zealand (NZ)": 27.68,
+      "Upper Silesia (PL)": 19.791,
+      "Borovnica (SI)": 29.308,
+      "Ivančna Gorica (SI)": 13.213,
+      "Moravče (SI)": 23.538
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 88.74783,
+     "seed_sd": null,
+     "site_median": 93.8295,
+     "per_site": {
+      "Obwalden (CH)": 95.656,
+      "Graubünden 1 (CH)": 95.167,
+      "Graubünden 2 (CH)": 95.009,
+      "Lower Rhine (DE)": 77.62,
+      "Saxony (DE)": 89.713,
+      "Corsica (FR)": 82.881,
+      "French Pyrenees (FR)": 84.171,
+      "New Zealand (NZ)": 61.433,
+      "Upper Silesia (PL)": 92.65,
+      "Borovnica (SI)": 97.06,
+      "Ivančna Gorica (SI)": 96.627,
+      "Moravče (SI)": 96.987
+     }
+    }
+   }
+  },
+  "OROS-Proto-24, sparse-augmented fine-tuning": {
+   "seeds": 3,
+   "points_per_s_native": 887882,
+   "points_per_s_native_with_raster": 656594,
+   "peak_gpu_memory_mb": 1151.4,
+   "native": {
+    "steep_rmse_cm": {
+     "mean": 13.02967,
+     "seed_sd": 1.74122,
+     "site_median": 9.91683,
+     "per_site": {
+      "Obwalden (CH)": 3.234,
+      "Graubünden 1 (CH)": 4.17667,
+      "Graubünden 2 (CH)": 8.72233,
+      "Lower Rhine (DE)": 11.11133,
+      "Saxony (DE)": 19.81033,
+      "Corsica (FR)": 29.11033,
+      "French Pyrenees (FR)": 26.315,
+      "New Zealand (NZ)": 25.13033,
+      "Upper Silesia (PL)": 4.426,
+      "Borovnica (SI)": 13.97667,
+      "Ivančna Gorica (SI)": 3.29867,
+      "Moravče (SI)": 7.04433
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 90.86161,
+     "seed_sd": 0.02828,
+     "site_median": 95.517,
+     "per_site": {
+      "Obwalden (CH)": 95.71133,
+      "Graubünden 1 (CH)": 95.32267,
+      "Graubünden 2 (CH)": 95.81267,
+      "Lower Rhine (DE)": 84.23667,
+      "Saxony (DE)": 90.98567,
+      "Corsica (FR)": 82.91267,
+      "French Pyrenees (FR)": 90.26033,
+      "New Zealand (NZ)": 67.14133,
+      "Upper Silesia (PL)": 95.89667,
+      "Borovnica (SI)": 97.41333,
+      "Ivančna Gorica (SI)": 97.62133,
+      "Moravče (SI)": 97.02467
+     }
+    }
+   },
+   "8 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 21.29264,
+     "seed_sd": 0.79248,
+     "site_median": 16.185,
+     "per_site": {
+      "Obwalden (CH)": 12.682,
+      "Graubünden 1 (CH)": 7.70267,
+      "Graubünden 2 (CH)": 21.612,
+      "Lower Rhine (DE)": 12.352,
+      "Saxony (DE)": 32.61067,
+      "Corsica (FR)": 40.36067,
+      "French Pyrenees (FR)": 56.059,
+      "New Zealand (NZ)": 13.78867,
+      "Upper Silesia (PL)": 8.58833,
+      "Borovnica (SI)": 22.22167,
+      "Ivančna Gorica (SI)": 8.95267,
+      "Moravče (SI)": 18.58133
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 90.21094,
+     "seed_sd": 0.12182,
+     "site_median": 94.63917,
+     "per_site": {
+      "Obwalden (CH)": 95.71933,
+      "Graubünden 1 (CH)": 95.314,
+      "Graubünden 2 (CH)": 95.52133,
+      "Lower Rhine (DE)": 83.08833,
+      "Saxony (DE)": 90.16933,
+      "Corsica (FR)": 83.681,
+      "French Pyrenees (FR)": 88.43433,
+      "New Zealand (NZ)": 67.13133,
+      "Upper Silesia (PL)": 93.96433,
+      "Borovnica (SI)": 96.92767,
+      "Ivančna Gorica (SI)": 96.00233,
+      "Moravče (SI)": 96.578
+     }
+    }
+   },
+   "4 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 31.94864,
+     "seed_sd": 1.17347,
+     "site_median": 24.78967,
+     "per_site": {
+      "Obwalden (CH)": 25.07,
+      "Graubünden 1 (CH)": 15.04367,
+      "Graubünden 2 (CH)": 33.03833,
+      "Lower Rhine (DE)": 24.50933,
+      "Saxony (DE)": 46.43867,
+      "Corsica (FR)": 53.709,
+      "French Pyrenees (FR)": 78.425,
+      "New Zealand (NZ)": 21.98933,
+      "Upper Silesia (PL)": 14.20167,
+      "Borovnica (SI)": 33.49433,
+      "Ivančna Gorica (SI)": 13.32333,
+      "Moravče (SI)": 24.141
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 89.34708,
+     "seed_sd": 0.17019,
+     "site_median": 94.17667,
+     "per_site": {
+      "Obwalden (CH)": 95.13733,
+      "Graubünden 1 (CH)": 95.36267,
+      "Graubünden 2 (CH)": 95.38667,
+      "Lower Rhine (DE)": 79.83167,
+      "Saxony (DE)": 90.25867,
+      "Corsica (FR)": 83.46833,
+      "French Pyrenees (FR)": 86.069,
+      "New Zealand (NZ)": 64.82,
+      "Upper Silesia (PL)": 93.216,
+      "Borovnica (SI)": 96.693,
+      "Ivančna Gorica (SI)": 95.54267,
+      "Moravče (SI)": 96.379
+     }
+    }
+   }
+  },
+  "OROS-Proto-24, standard fine-tuning": {
+   "seeds": 3,
+   "points_per_s_native": 907900,
+   "points_per_s_native_with_raster": 667004,
+   "peak_gpu_memory_mb": 1151.4,
+   "native": {
+    "steep_rmse_cm": {
+     "mean": 12.66222,
+     "seed_sd": 1.47357,
+     "site_median": 7.92033,
+     "per_site": {
+      "Obwalden (CH)": 3.53567,
+      "Graubünden 1 (CH)": 4.29067,
+      "Graubünden 2 (CH)": 8.74267,
+      "Lower Rhine (DE)": 11.26467,
+      "Saxony (DE)": 27.68667,
+      "Corsica (FR)": 32.34833,
+      "French Pyrenees (FR)": 25.04167,
+      "New Zealand (NZ)": 17.177,
+      "Upper Silesia (PL)": 4.47033,
+      "Borovnica (SI)": 7.098,
+      "Ivančna Gorica (SI)": 4.30767,
+      "Moravče (SI)": 5.98333
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 90.69,
+     "seed_sd": 0.15926,
+     "site_median": 95.5275,
+     "per_site": {
+      "Obwalden (CH)": 95.76167,
+      "Graubünden 1 (CH)": 95.29333,
+      "Graubünden 2 (CH)": 95.80833,
+      "Lower Rhine (DE)": 83.411,
+      "Saxony (DE)": 90.641,
+      "Corsica (FR)": 82.11033,
+      "French Pyrenees (FR)": 90.10133,
+      "New Zealand (NZ)": 66.77833,
+      "Upper Silesia (PL)": 95.85233,
+      "Borovnica (SI)": 97.46333,
+      "Ivančna Gorica (SI)": 97.79867,
+      "Moravče (SI)": 97.26033
+     }
+    }
+   },
+   "8 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 21.64719,
+     "seed_sd": 1.15193,
+     "site_median": 15.04,
+     "per_site": {
+      "Obwalden (CH)": 12.29533,
+      "Graubünden 1 (CH)": 7.721,
+      "Graubünden 2 (CH)": 21.23767,
+      "Lower Rhine (DE)": 11.26467,
+      "Saxony (DE)": 37.90233,
+      "Corsica (FR)": 40.79333,
+      "French Pyrenees (FR)": 56.459,
+      "New Zealand (NZ)": 14.42967,
+      "Upper Silesia (PL)": 9.39833,
+      "Borovnica (SI)": 24.48167,
+      "Ivančna Gorica (SI)": 8.133,
+      "Moravče (SI)": 15.65033
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 90.082,
+     "seed_sd": 0.09493,
+     "site_median": 94.5165,
+     "per_site": {
+      "Obwalden (CH)": 95.721,
+      "Graubünden 1 (CH)": 95.28733,
+      "Graubünden 2 (CH)": 95.45733,
+      "Lower Rhine (DE)": 82.646,
+      "Saxony (DE)": 90.00033,
+      "Corsica (FR)": 83.83733,
+      "French Pyrenees (FR)": 87.44667,
+      "New Zealand (NZ)": 66.08,
+      "Upper Silesia (PL)": 93.74567,
+      "Borovnica (SI)": 97.024,
+      "Ivančna Gorica (SI)": 96.69367,
+      "Moravče (SI)": 97.04467
+     }
+    }
+   },
+   "4 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 32.76964,
+     "seed_sd": 1.33938,
+     "site_median": 25.48417,
+     "per_site": {
+      "Obwalden (CH)": 22.54933,
+      "Graubünden 1 (CH)": 15.04,
+      "Graubünden 2 (CH)": 33.94533,
+      "Lower Rhine (DE)": 22.45067,
+      "Saxony (DE)": 51.782,
+      "Corsica (FR)": 52.30067,
+      "French Pyrenees (FR)": 79.37733,
+      "New Zealand (NZ)": 22.45733,
+      "Upper Silesia (PL)": 15.03233,
+      "Borovnica (SI)": 36.61167,
+      "Ivančna Gorica (SI)": 13.27,
+      "Moravče (SI)": 28.419
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 89.23144,
+     "seed_sd": 0.09053,
+     "site_median": 94.1515,
+     "per_site": {
+      "Obwalden (CH)": 95.68267,
+      "Graubünden 1 (CH)": 95.321,
+      "Graubünden 2 (CH)": 95.25733,
+      "Lower Rhine (DE)": 78.76467,
+      "Saxony (DE)": 90.641,
+      "Corsica (FR)": 83.63533,
+      "French Pyrenees (FR)": 84.342,
+      "New Zealand (NZ)": 64.244,
+      "Upper Silesia (PL)": 93.04567,
+      "Borovnica (SI)": 96.824,
+      "Ivančna Gorica (SI)": 96.262,
+      "Moravče (SI)": 96.75767
+     }
+    }
+   }
+  },
+  "OROS-Proto-24, frozen linear probe": {
+   "seeds": 1,
+   "points_per_s_native": 904103,
+   "points_per_s_native_with_raster": 664772,
+   "peak_gpu_memory_mb": 1151.4,
+   "native": {
+    "steep_rmse_cm": {
+     "mean": 14.42117,
+     "seed_sd": null,
+     "site_median": 7.759,
+     "per_site": {
+      "Obwalden (CH)": 3.684,
+      "Graubünden 1 (CH)": 6.438,
+      "Graubünden 2 (CH)": 9.08,
+      "Lower Rhine (DE)": 16.871,
+      "Saxony (DE)": 38.105,
+      "Corsica (FR)": 34.451,
+      "French Pyrenees (FR)": 33.971,
+      "New Zealand (NZ)": 10.525,
+      "Upper Silesia (PL)": 4.812,
+      "Borovnica (SI)": 6.105,
+      "Ivančna Gorica (SI)": 3.249,
+      "Moravče (SI)": 5.763
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 90.1345,
+     "seed_sd": null,
+     "site_median": 95.1675,
+     "per_site": {
+      "Obwalden (CH)": 95.492,
+      "Graubünden 1 (CH)": 94.843,
+      "Graubünden 2 (CH)": 95.583,
+      "Lower Rhine (DE)": 82.446,
+      "Saxony (DE)": 89.332,
+      "Corsica (FR)": 82.0,
+      "French Pyrenees (FR)": 87.768,
+      "New Zealand (NZ)": 66.528,
+      "Upper Silesia (PL)": 95.74,
+      "Borovnica (SI)": 97.677,
+      "Ivančna Gorica (SI)": 97.377,
+      "Moravče (SI)": 96.828
+     }
+    }
+   },
+   "8 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 24.50458,
+     "seed_sd": null,
+     "site_median": 15.996,
+     "per_site": {
+      "Obwalden (CH)": 11.939,
+      "Graubünden 1 (CH)": 9.656,
+      "Graubünden 2 (CH)": 21.12,
+      "Lower Rhine (DE)": 14.037,
+      "Saxony (DE)": 36.556,
+      "Corsica (FR)": 47.733,
+      "French Pyrenees (FR)": 82.893,
+      "New Zealand (NZ)": 15.538,
+      "Upper Silesia (PL)": 8.589,
+      "Borovnica (SI)": 20.629,
+      "Ivančna Gorica (SI)": 8.911,
+      "Moravče (SI)": 16.454
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 89.529,
+     "seed_sd": null,
+     "site_median": 94.3005,
+     "per_site": {
+      "Obwalden (CH)": 95.797,
+      "Graubünden 1 (CH)": 94.856,
+      "Graubünden 2 (CH)": 95.196,
+      "Lower Rhine (DE)": 80.996,
+      "Saxony (DE)": 90.419,
+      "Corsica (FR)": 82.523,
+      "French Pyrenees (FR)": 84.934,
+      "New Zealand (NZ)": 65.672,
+      "Upper Silesia (PL)": 93.745,
+      "Borovnica (SI)": 97.18,
+      "Ivančna Gorica (SI)": 96.415,
+      "Moravče (SI)": 96.615
+     }
+    }
+   },
+   "4 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 36.69233,
+     "seed_sd": null,
+     "site_median": 27.5855,
+     "per_site": {
+      "Obwalden (CH)": 23.732,
+      "Graubünden 1 (CH)": 16.487,
+      "Graubünden 2 (CH)": 33.067,
+      "Lower Rhine (DE)": 28.279,
+      "Saxony (DE)": 90.45,
+      "Corsica (FR)": 56.91,
+      "French Pyrenees (FR)": 78.118,
+      "New Zealand (NZ)": 26.892,
+      "Upper Silesia (PL)": 19.717,
+      "Borovnica (SI)": 29.111,
+      "Ivančna Gorica (SI)": 13.217,
+      "Moravče (SI)": 24.328
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 88.48933,
+     "seed_sd": null,
+     "site_median": 93.874,
+     "per_site": {
+      "Obwalden (CH)": 95.616,
+      "Graubünden 1 (CH)": 94.938,
+      "Graubünden 2 (CH)": 95.026,
+      "Lower Rhine (DE)": 76.76,
+      "Saxony (DE)": 90.16,
+      "Corsica (FR)": 82.36,
+      "French Pyrenees (FR)": 83.372,
+      "New Zealand (NZ)": 61.725,
+      "Upper Silesia (PL)": 92.81,
+      "Borovnica (SI)": 96.677,
+      "Ivančna Gorica (SI)": 95.959,
+      "Moravče (SI)": 96.469
+     }
+    }
+   }
+  },
+  "OROS-JEPA-8, sparse-augmented fine-tuning": {
+   "seeds": 3,
+   "points_per_s_native": 868219,
+   "points_per_s_native_with_raster": 643768,
+   "peak_gpu_memory_mb": 1151.4,
+   "native": {
+    "steep_rmse_cm": {
+     "mean": 11.66928,
+     "seed_sd": 0.59214,
+     "site_median": 7.80467,
+     "per_site": {
+      "Obwalden (CH)": 3.28933,
+      "Graubünden 1 (CH)": 3.92433,
+      "Graubünden 2 (CH)": 8.35833,
+      "Lower Rhine (DE)": 10.90567,
+      "Saxony (DE)": 24.778,
+      "Corsica (FR)": 29.133,
+      "French Pyrenees (FR)": 21.28333,
+      "New Zealand (NZ)": 17.22267,
+      "Upper Silesia (PL)": 4.98267,
+      "Borovnica (SI)": 7.251,
+      "Ivančna Gorica (SI)": 2.389,
+      "Moravče (SI)": 6.514
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 90.76642,
+     "seed_sd": 0.08173,
+     "site_median": 95.47867,
+     "per_site": {
+      "Obwalden (CH)": 95.60133,
+      "Graubünden 1 (CH)": 95.356,
+      "Graubünden 2 (CH)": 95.82267,
+      "Lower Rhine (DE)": 85.07233,
+      "Saxony (DE)": 89.93967,
+      "Corsica (FR)": 82.414,
+      "French Pyrenees (FR)": 90.05533,
+      "New Zealand (NZ)": 66.86333,
+      "Upper Silesia (PL)": 95.81667,
+      "Borovnica (SI)": 97.52233,
+      "Ivančna Gorica (SI)": 97.85033,
+      "Moravče (SI)": 96.883
+     }
+    }
+   },
+   "8 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 21.15969,
+     "seed_sd": 0.22039,
+     "site_median": 15.55783,
+     "per_site": {
+      "Obwalden (CH)": 12.69367,
+      "Graubünden 1 (CH)": 7.6,
+      "Graubünden 2 (CH)": 21.78167,
+      "Lower Rhine (DE)": 9.986,
+      "Saxony (DE)": 35.89067,
+      "Corsica (FR)": 43.24067,
+      "French Pyrenees (FR)": 53.884,
+      "New Zealand (NZ)": 13.82167,
+      "Upper Silesia (PL)": 9.215,
+      "Borovnica (SI)": 20.26167,
+      "Ivančna Gorica (SI)": 8.24733,
+      "Moravče (SI)": 17.294
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 90.21825,
+     "seed_sd": 0.06941,
+     "site_median": 94.518,
+     "per_site": {
+      "Obwalden (CH)": 95.80367,
+      "Graubünden 1 (CH)": 95.35567,
+      "Graubünden 2 (CH)": 95.474,
+      "Lower Rhine (DE)": 84.26567,
+      "Saxony (DE)": 89.71567,
+      "Corsica (FR)": 83.19267,
+      "French Pyrenees (FR)": 88.445,
+      "New Zealand (NZ)": 66.966,
+      "Upper Silesia (PL)": 93.68033,
+      "Borovnica (SI)": 97.036,
+      "Ivančna Gorica (SI)": 96.19433,
+      "Moravče (SI)": 96.49
+     }
+    }
+   },
+   "4 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 32.42786,
+     "seed_sd": 0.61541,
+     "site_median": 28.816,
+     "per_site": {
+      "Obwalden (CH)": 23.13867,
+      "Graubünden 1 (CH)": 14.99433,
+      "Graubünden 2 (CH)": 32.969,
+      "Lower Rhine (DE)": 29.32633,
+      "Saxony (DE)": 52.34467,
+      "Corsica (FR)": 56.72933,
+      "French Pyrenees (FR)": 69.184,
+      "New Zealand (NZ)": 22.90333,
+      "Upper Silesia (PL)": 16.624,
+      "Borovnica (SI)": 29.10733,
+      "Ivančna Gorica (SI)": 13.28867,
+      "Moravče (SI)": 28.52467
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 89.34114,
+     "seed_sd": 0.08815,
+     "site_median": 93.88183,
+     "per_site": {
+      "Obwalden (CH)": 94.811,
+      "Graubünden 1 (CH)": 95.38633,
+      "Graubünden 2 (CH)": 95.35367,
+      "Lower Rhine (DE)": 79.687,
+      "Saxony (DE)": 89.999,
+      "Corsica (FR)": 83.02167,
+      "French Pyrenees (FR)": 86.30033,
+      "New Zealand (NZ)": 65.75833,
+      "Upper Silesia (PL)": 92.95267,
+      "Borovnica (SI)": 96.706,
+      "Ivančna Gorica (SI)": 95.60233,
+      "Moravče (SI)": 96.51533
+     }
+    }
+   }
+  },
+  "OROS-JEPA-8, standard fine-tuning": {
+   "seeds": 3,
+   "points_per_s_native": 871428,
+   "points_per_s_native_with_raster": 646106,
+   "peak_gpu_memory_mb": 1151.4,
+   "native": {
+    "steep_rmse_cm": {
+     "mean": 13.08994,
+     "seed_sd": 0.82882,
+     "site_median": 8.60833,
+     "per_site": {
+      "Obwalden (CH)": 4.80367,
+      "Graubünden 1 (CH)": 4.18967,
+      "Graubünden 2 (CH)": 8.61233,
+      "Lower Rhine (DE)": 11.03867,
+      "Saxony (DE)": 35.86333,
+      "Corsica (FR)": 33.32833,
+      "French Pyrenees (FR)": 22.61767,
+      "New Zealand (NZ)": 15.44167,
+      "Upper Silesia (PL)": 4.653,
+      "Borovnica (SI)": 8.60433,
+      "Ivančna Gorica (SI)": 1.955,
+      "Moravče (SI)": 5.97167
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 90.57983,
+     "seed_sd": 0.06564,
+     "site_median": 95.5265,
+     "per_site": {
+      "Obwalden (CH)": 95.73967,
+      "Graubünden 1 (CH)": 95.31333,
+      "Graubünden 2 (CH)": 95.83533,
+      "Lower Rhine (DE)": 84.06867,
+      "Saxony (DE)": 89.76767,
+      "Corsica (FR)": 81.774,
+      "French Pyrenees (FR)": 90.05367,
+      "New Zealand (NZ)": 66.39333,
+      "Upper Silesia (PL)": 95.84433,
+      "Borovnica (SI)": 97.43867,
+      "Ivančna Gorica (SI)": 97.76867,
+      "Moravče (SI)": 96.96067
+     }
+    }
+   },
+   "8 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 21.847,
+     "seed_sd": 0.42912,
+     "site_median": 14.94883,
+     "per_site": {
+      "Obwalden (CH)": 12.65133,
+      "Graubünden 1 (CH)": 7.759,
+      "Graubünden 2 (CH)": 21.09067,
+      "Lower Rhine (DE)": 9.90467,
+      "Saxony (DE)": 45.499,
+      "Corsica (FR)": 40.35933,
+      "French Pyrenees (FR)": 56.009,
+      "New Zealand (NZ)": 14.07633,
+      "Upper Silesia (PL)": 9.68367,
+      "Borovnica (SI)": 21.226,
+      "Ivančna Gorica (SI)": 8.08367,
+      "Moravče (SI)": 15.82133
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 90.15019,
+     "seed_sd": 0.07273,
+     "site_median": 94.46933,
+     "per_site": {
+      "Obwalden (CH)": 95.71533,
+      "Graubünden 1 (CH)": 95.315,
+      "Graubünden 2 (CH)": 95.429,
+      "Lower Rhine (DE)": 83.49467,
+      "Saxony (DE)": 89.76567,
+      "Corsica (FR)": 83.67033,
+      "French Pyrenees (FR)": 87.168,
+      "New Zealand (NZ)": 66.539,
+      "Upper Silesia (PL)": 93.62367,
+      "Borovnica (SI)": 97.129,
+      "Ivančna Gorica (SI)": 96.97067,
+      "Moravče (SI)": 96.982
+     }
+    }
+   },
+   "4 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 32.80494,
+     "seed_sd": 0.7995,
+     "site_median": 28.18783,
+     "per_site": {
+      "Obwalden (CH)": 22.59733,
+      "Graubünden 1 (CH)": 15.12667,
+      "Graubünden 2 (CH)": 33.632,
+      "Lower Rhine (DE)": 26.168,
+      "Saxony (DE)": 47.77767,
+      "Corsica (FR)": 52.934,
+      "French Pyrenees (FR)": 77.098,
+      "New Zealand (NZ)": 22.97133,
+      "Upper Silesia (PL)": 15.448,
+      "Borovnica (SI)": 30.20767,
+      "Ivančna Gorica (SI)": 13.216,
+      "Moravče (SI)": 36.48267
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 89.32769,
+     "seed_sd": 0.09618,
+     "site_median": 94.07767,
+     "per_site": {
+      "Obwalden (CH)": 95.533,
+      "Graubünden 1 (CH)": 95.34733,
+      "Graubünden 2 (CH)": 95.21767,
+      "Lower Rhine (DE)": 78.88567,
+      "Saxony (DE)": 90.71833,
+      "Corsica (FR)": 83.388,
+      "French Pyrenees (FR)": 84.242,
+      "New Zealand (NZ)": 65.317,
+      "Upper Silesia (PL)": 92.93767,
+      "Borovnica (SI)": 96.825,
+      "Ivančna Gorica (SI)": 96.60467,
+      "Moravče (SI)": 96.916
+     }
+    }
+   }
+  },
+  "OROS-JEPA-8, frozen linear probe": {
+   "seeds": 1,
+   "points_per_s_native": 911180,
+   "points_per_s_native_with_raster": 668500,
+   "peak_gpu_memory_mb": 1151.4,
+   "native": {
+    "steep_rmse_cm": {
+     "mean": 14.81258,
+     "seed_sd": null,
+     "site_median": 8.71,
+     "per_site": {
+      "Obwalden (CH)": 3.359,
+      "Graubünden 1 (CH)": 5.027,
+      "Graubünden 2 (CH)": 9.107,
+      "Lower Rhine (DE)": 17.244,
+      "Saxony (DE)": 41.066,
+      "Corsica (FR)": 34.756,
+      "French Pyrenees (FR)": 34.797,
+      "New Zealand (NZ)": 9.21,
+      "Upper Silesia (PL)": 8.313,
+      "Borovnica (SI)": 4.886,
+      "Ivančna Gorica (SI)": 2.377,
+      "Moravče (SI)": 7.609
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 90.00775,
+     "seed_sd": null,
+     "site_median": 95.2605,
+     "per_site": {
+      "Obwalden (CH)": 95.606,
+      "Graubünden 1 (CH)": 95.118,
+      "Graubünden 2 (CH)": 95.601,
+      "Lower Rhine (DE)": 82.478,
+      "Saxony (DE)": 88.462,
+      "Corsica (FR)": 81.563,
+      "French Pyrenees (FR)": 87.58,
+      "New Zealand (NZ)": 65.722,
+      "Upper Silesia (PL)": 95.403,
+      "Borovnica (SI)": 97.674,
+      "Ivančna Gorica (SI)": 97.981,
+      "Moravče (SI)": 96.905
+     }
+    }
+   },
+   "8 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 22.72958,
+     "seed_sd": null,
+     "site_median": 14.9215,
+     "per_site": {
+      "Obwalden (CH)": 12.51,
+      "Graubünden 1 (CH)": 8.256,
+      "Graubünden 2 (CH)": 21.556,
+      "Lower Rhine (DE)": 10.576,
+      "Saxony (DE)": 44.466,
+      "Corsica (FR)": 42.076,
+      "French Pyrenees (FR)": 61.528,
+      "New Zealand (NZ)": 14.54,
+      "Upper Silesia (PL)": 12.024,
+      "Borovnica (SI)": 20.344,
+      "Ivančna Gorica (SI)": 9.576,
+      "Moravče (SI)": 15.303
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 89.4985,
+     "seed_sd": null,
+     "site_median": 94.151,
+     "per_site": {
+      "Obwalden (CH)": 95.714,
+      "Graubünden 1 (CH)": 95.192,
+      "Graubünden 2 (CH)": 95.15,
+      "Lower Rhine (DE)": 82.143,
+      "Saxony (DE)": 88.608,
+      "Corsica (FR)": 83.143,
+      "French Pyrenees (FR)": 85.281,
+      "New Zealand (NZ)": 65.347,
+      "Upper Silesia (PL)": 93.152,
+      "Borovnica (SI)": 97.324,
+      "Ivančna Gorica (SI)": 95.781,
+      "Moravče (SI)": 97.147
+     }
+    }
+   },
+   "4 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 33.66458,
+     "seed_sd": null,
+     "site_median": 25.4615,
+     "per_site": {
+      "Obwalden (CH)": 23.076,
+      "Graubünden 1 (CH)": 15.074,
+      "Graubünden 2 (CH)": 33.567,
+      "Lower Rhine (DE)": 26.641,
+      "Saxony (DE)": 60.408,
+      "Corsica (FR)": 51.432,
+      "French Pyrenees (FR)": 80.344,
+      "New Zealand (NZ)": 24.173,
+      "Upper Silesia (PL)": 21.014,
+      "Borovnica (SI)": 31.051,
+      "Ivančna Gorica (SI)": 12.913,
+      "Moravče (SI)": 24.282
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 88.65025,
+     "seed_sd": null,
+     "site_median": 93.5865,
+     "per_site": {
+      "Obwalden (CH)": 95.332,
+      "Graubünden 1 (CH)": 95.309,
+      "Graubünden 2 (CH)": 94.797,
+      "Lower Rhine (DE)": 76.46,
+      "Saxony (DE)": 88.75,
+      "Corsica (FR)": 82.883,
+      "French Pyrenees (FR)": 84.284,
+      "New Zealand (NZ)": 63.657,
+      "Upper Silesia (PL)": 92.376,
+      "Borovnica (SI)": 96.834,
+      "Ivančna Gorica (SI)": 96.484,
+      "Moravče (SI)": 96.637
+     }
+    }
+   }
+  },
+  "OROS-Proto-8, sparse-augmented fine-tuning": {
+   "seeds": 3,
+   "points_per_s_native": 843313,
+   "points_per_s_native_with_raster": 628328,
+   "peak_gpu_memory_mb": 1151.4,
+   "native": {
+    "steep_rmse_cm": {
+     "mean": 11.68303,
+     "seed_sd": 0.81842,
+     "site_median": 7.7235,
+     "per_site": {
+      "Obwalden (CH)": 3.128,
+      "Graubünden 1 (CH)": 3.86633,
+      "Graubünden 2 (CH)": 8.181,
+      "Lower Rhine (DE)": 10.96333,
+      "Saxony (DE)": 24.38767,
+      "Corsica (FR)": 30.103,
+      "French Pyrenees (FR)": 24.745,
+      "New Zealand (NZ)": 15.875,
+      "Upper Silesia (PL)": 4.68033,
+      "Borovnica (SI)": 7.266,
+      "Ivančna Gorica (SI)": 1.52867,
+      "Moravče (SI)": 5.472
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 90.80619,
+     "seed_sd": 0.07927,
+     "site_median": 95.53333,
+     "per_site": {
+      "Obwalden (CH)": 95.68533,
+      "Graubünden 1 (CH)": 95.38133,
+      "Graubünden 2 (CH)": 95.82733,
+      "Lower Rhine (DE)": 84.84233,
+      "Saxony (DE)": 90.075,
+      "Corsica (FR)": 82.55133,
+      "French Pyrenees (FR)": 90.16067,
+      "New Zealand (NZ)": 66.676,
+      "Upper Silesia (PL)": 95.787,
+      "Borovnica (SI)": 97.52433,
+      "Ivančna Gorica (SI)": 98.03267,
+      "Moravče (SI)": 97.131
+     }
+    }
+   },
+   "8 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 20.96175,
+     "seed_sd": 0.45774,
+     "site_median": 15.52583,
+     "per_site": {
+      "Obwalden (CH)": 12.87133,
+      "Graubünden 1 (CH)": 7.59467,
+      "Graubünden 2 (CH)": 20.88067,
+      "Lower Rhine (DE)": 11.07833,
+      "Saxony (DE)": 34.974,
+      "Corsica (FR)": 41.379,
+      "French Pyrenees (FR)": 53.46,
+      "New Zealand (NZ)": 13.927,
+      "Upper Silesia (PL)": 9.203,
+      "Borovnica (SI)": 20.336,
+      "Ivančna Gorica (SI)": 8.71233,
+      "Moravče (SI)": 17.12467
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 90.25875,
+     "seed_sd": 0.04385,
+     "site_median": 94.569,
+     "per_site": {
+      "Obwalden (CH)": 95.758,
+      "Graubünden 1 (CH)": 95.37967,
+      "Graubünden 2 (CH)": 95.503,
+      "Lower Rhine (DE)": 84.22233,
+      "Saxony (DE)": 89.65967,
+      "Corsica (FR)": 83.51133,
+      "French Pyrenees (FR)": 88.71967,
+      "New Zealand (NZ)": 67.03633,
+      "Upper Silesia (PL)": 93.75833,
+      "Borovnica (SI)": 97.03733,
+      "Ivančna Gorica (SI)": 95.84333,
+      "Moravče (SI)": 96.676
+     }
+    }
+   },
+   "4 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 31.61911,
+     "seed_sd": 0.49901,
+     "site_median": 26.75933,
+     "per_site": {
+      "Obwalden (CH)": 22.80467,
+      "Graubünden 1 (CH)": 14.89633,
+      "Graubünden 2 (CH)": 33.113,
+      "Lower Rhine (DE)": 29.313,
+      "Saxony (DE)": 50.07033,
+      "Corsica (FR)": 53.576,
+      "French Pyrenees (FR)": 71.29967,
+      "New Zealand (NZ)": 22.139,
+      "Upper Silesia (PL)": 14.53367,
+      "Borovnica (SI)": 29.29633,
+      "Ivančna Gorica (SI)": 14.165,
+      "Moravče (SI)": 24.22233
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 89.38461,
+     "seed_sd": 0.24295,
+     "site_median": 93.85117,
+     "per_site": {
+      "Obwalden (CH)": 94.57433,
+      "Graubünden 1 (CH)": 95.393,
+      "Graubünden 2 (CH)": 95.30267,
+      "Lower Rhine (DE)": 79.62367,
+      "Saxony (DE)": 89.83133,
+      "Corsica (FR)": 83.30467,
+      "French Pyrenees (FR)": 86.12333,
+      "New Zealand (NZ)": 66.198,
+      "Upper Silesia (PL)": 93.128,
+      "Borovnica (SI)": 96.58467,
+      "Ivančna Gorica (SI)": 95.89233,
+      "Moravče (SI)": 96.65933
+     }
+    }
+   }
+  },
+  "OROS-Proto-8, standard fine-tuning": {
+   "seeds": 3,
+   "points_per_s_native": 877017,
+   "points_per_s_native_with_raster": 649077,
+   "peak_gpu_memory_mb": 1151.4,
+   "native": {
+    "steep_rmse_cm": {
+     "mean": 12.75958,
+     "seed_sd": 0.43951,
+     "site_median": 7.89333,
+     "per_site": {
+      "Obwalden (CH)": 3.74533,
+      "Graubünden 1 (CH)": 4.35,
+      "Graubünden 2 (CH)": 8.91633,
+      "Lower Rhine (DE)": 11.335,
+      "Saxony (DE)": 37.62033,
+      "Corsica (FR)": 32.45133,
+      "French Pyrenees (FR)": 23.85367,
+      "New Zealand (NZ)": 11.796,
+      "Upper Silesia (PL)": 4.46667,
+      "Borovnica (SI)": 6.87033,
+      "Ivančna Gorica (SI)": 1.74,
+      "Moravče (SI)": 5.97
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 90.69203,
+     "seed_sd": 0.08825,
+     "site_median": 95.51167,
+     "per_site": {
+      "Obwalden (CH)": 95.69867,
+      "Graubünden 1 (CH)": 95.32467,
+      "Graubünden 2 (CH)": 95.80633,
+      "Lower Rhine (DE)": 84.146,
+      "Saxony (DE)": 90.32933,
+      "Corsica (FR)": 82.10867,
+      "French Pyrenees (FR)": 90.27367,
+      "New Zealand (NZ)": 66.366,
+      "Upper Silesia (PL)": 95.81967,
+      "Borovnica (SI)": 97.57567,
+      "Ivančna Gorica (SI)": 97.905,
+      "Moravče (SI)": 96.95067
+     }
+    }
+   },
+   "8 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 21.68186,
+     "seed_sd": 0.48075,
+     "site_median": 14.8225,
+     "per_site": {
+      "Obwalden (CH)": 12.41633,
+      "Graubünden 1 (CH)": 7.93733,
+      "Graubünden 2 (CH)": 21.867,
+      "Lower Rhine (DE)": 10.62133,
+      "Saxony (DE)": 43.587,
+      "Corsica (FR)": 39.44033,
+      "French Pyrenees (FR)": 55.89233,
+      "New Zealand (NZ)": 14.016,
+      "Upper Silesia (PL)": 9.35933,
+      "Borovnica (SI)": 21.34633,
+      "Ivančna Gorica (SI)": 8.07,
+      "Moravče (SI)": 15.629
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 90.25375,
+     "seed_sd": 0.10925,
+     "site_median": 94.49667,
+     "per_site": {
+      "Obwalden (CH)": 95.72,
+      "Graubünden 1 (CH)": 95.33067,
+      "Graubünden 2 (CH)": 95.44567,
+      "Lower Rhine (DE)": 83.45067,
+      "Saxony (DE)": 90.49267,
+      "Corsica (FR)": 83.893,
+      "French Pyrenees (FR)": 87.64033,
+      "New Zealand (NZ)": 66.593,
+      "Upper Silesia (PL)": 93.66267,
+      "Borovnica (SI)": 97.088,
+      "Ivančna Gorica (SI)": 96.767,
+      "Moravče (SI)": 96.96133
+     }
+    }
+   },
+   "4 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 32.87881,
+     "seed_sd": 0.55306,
+     "site_median": 27.98867,
+     "per_site": {
+      "Obwalden (CH)": 22.60533,
+      "Graubünden 1 (CH)": 15.11133,
+      "Graubünden 2 (CH)": 33.64733,
+      "Lower Rhine (DE)": 26.28433,
+      "Saxony (DE)": 47.22367,
+      "Corsica (FR)": 51.78267,
+      "French Pyrenees (FR)": 80.227,
+      "New Zealand (NZ)": 22.82667,
+      "Upper Silesia (PL)": 15.61167,
+      "Borovnica (SI)": 29.693,
+      "Ivančna Gorica (SI)": 13.30433,
+      "Moravče (SI)": 36.22833
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 89.31256,
+     "seed_sd": 0.10851,
+     "site_median": 94.0635,
+     "per_site": {
+      "Obwalden (CH)": 95.47867,
+      "Graubünden 1 (CH)": 95.334,
+      "Graubünden 2 (CH)": 95.198,
+      "Lower Rhine (DE)": 78.597,
+      "Saxony (DE)": 91.26233,
+      "Corsica (FR)": 83.55933,
+      "French Pyrenees (FR)": 84.64033,
+      "New Zealand (NZ)": 65.25967,
+      "Upper Silesia (PL)": 92.929,
+      "Borovnica (SI)": 96.70233,
+      "Ivančna Gorica (SI)": 95.96267,
+      "Moravče (SI)": 96.82733
+     }
+    }
+   }
+  },
+  "OROS-Proto-8, frozen linear probe": {
+   "seeds": 1,
+   "points_per_s_native": 883846,
+   "points_per_s_native_with_raster": 652769,
+   "peak_gpu_memory_mb": 1151.4,
+   "native": {
+    "steep_rmse_cm": {
+     "mean": 16.06083,
+     "seed_sd": null,
+     "site_median": 9.3945,
+     "per_site": {
+      "Obwalden (CH)": 3.523,
+      "Graubünden 1 (CH)": 5.261,
+      "Graubünden 2 (CH)": 9.436,
+      "Lower Rhine (DE)": 17.141,
+      "Saxony (DE)": 38.26,
+      "Corsica (FR)": 41.249,
+      "French Pyrenees (FR)": 37.336,
+      "New Zealand (NZ)": 9.353,
+      "Upper Silesia (PL)": 7.578,
+      "Borovnica (SI)": 15.403,
+      "Ivančna Gorica (SI)": 2.397,
+      "Moravče (SI)": 5.793
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 89.86625,
+     "seed_sd": null,
+     "site_median": 95.3095,
+     "per_site": {
+      "Obwalden (CH)": 95.495,
+      "Graubünden 1 (CH)": 95.13,
+      "Graubünden 2 (CH)": 95.566,
+      "Lower Rhine (DE)": 82.684,
+      "Saxony (DE)": 88.647,
+      "Corsica (FR)": 80.502,
+      "French Pyrenees (FR)": 87.021,
+      "New Zealand (NZ)": 65.493,
+      "Upper Silesia (PL)": 95.489,
+      "Borovnica (SI)": 97.578,
+      "Ivančna Gorica (SI)": 98.016,
+      "Moravče (SI)": 96.774
+     }
+    }
+   },
+   "8 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 24.71108,
+     "seed_sd": null,
+     "site_median": 19.358,
+     "per_site": {
+      "Obwalden (CH)": 13.245,
+      "Graubünden 1 (CH)": 8.358,
+      "Graubünden 2 (CH)": 23.481,
+      "Lower Rhine (DE)": 11.269,
+      "Saxony (DE)": 38.114,
+      "Corsica (FR)": 41.648,
+      "French Pyrenees (FR)": 61.86,
+      "New Zealand (NZ)": 14.279,
+      "Upper Silesia (PL)": 12.54,
+      "Borovnica (SI)": 31.816,
+      "Ivančna Gorica (SI)": 24.688,
+      "Moravče (SI)": 15.235
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 89.47467,
+     "seed_sd": null,
+     "site_median": 94.0505,
+     "per_site": {
+      "Obwalden (CH)": 95.756,
+      "Graubünden 1 (CH)": 95.22,
+      "Graubünden 2 (CH)": 95.033,
+      "Lower Rhine (DE)": 81.387,
+      "Saxony (DE)": 89.204,
+      "Corsica (FR)": 83.183,
+      "French Pyrenees (FR)": 85.324,
+      "New Zealand (NZ)": 64.63,
+      "Upper Silesia (PL)": 93.068,
+      "Borovnica (SI)": 97.18,
+      "Ivančna Gorica (SI)": 96.403,
+      "Moravče (SI)": 97.308
+     }
+    }
+   },
+   "4 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 36.52383,
+     "seed_sd": null,
+     "site_median": 27.0525,
+     "per_site": {
+      "Obwalden (CH)": 25.503,
+      "Graubünden 1 (CH)": 15.512,
+      "Graubünden 2 (CH)": 34.571,
+      "Lower Rhine (DE)": 26.567,
+      "Saxony (DE)": 54.965,
+      "Corsica (FR)": 52.991,
+      "French Pyrenees (FR)": 81.944,
+      "New Zealand (NZ)": 23.763,
+      "Upper Silesia (PL)": 27.538,
+      "Borovnica (SI)": 57.986,
+      "Ivančna Gorica (SI)": 12.831,
+      "Moravče (SI)": 24.115
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 88.59908,
+     "seed_sd": null,
+     "site_median": 93.361,
+     "per_site": {
+      "Obwalden (CH)": 95.011,
+      "Graubünden 1 (CH)": 95.28,
+      "Graubünden 2 (CH)": 94.755,
+      "Lower Rhine (DE)": 77.19,
+      "Saxony (DE)": 89.028,
+      "Corsica (FR)": 82.974,
+      "French Pyrenees (FR)": 84.428,
+      "New Zealand (NZ)": 63.088,
+      "Upper Silesia (PL)": 91.967,
+      "Borovnica (SI)": 96.59,
+      "Ivančna Gorica (SI)": 96.07,
+      "Moravče (SI)": 96.808
+     }
+    }
+   }
+  },
+  "ForPT, sparse-augmented fine-tuning": {
+   "seeds": 3,
+   "points_per_s_native": 836554,
+   "points_per_s_native_with_raster": 626442,
+   "peak_gpu_memory_mb": 1151.4,
+   "native": {
+    "steep_rmse_cm": {
+     "mean": 12.49906,
+     "seed_sd": 0.92639,
+     "site_median": 7.1195,
+     "per_site": {
+      "Obwalden (CH)": 3.747,
+      "Graubünden 1 (CH)": 5.16833,
+      "Graubünden 2 (CH)": 8.322,
+      "Lower Rhine (DE)": 11.23467,
+      "Saxony (DE)": 27.173,
+      "Corsica (FR)": 31.08733,
+      "French Pyrenees (FR)": 27.83867,
+      "New Zealand (NZ)": 16.104,
+      "Upper Silesia (PL)": 5.158,
+      "Borovnica (SI)": 5.917,
+      "Ivančna Gorica (SI)": 3.391,
+      "Moravče (SI)": 4.84767
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 90.64803,
+     "seed_sd": 0.27114,
+     "site_median": 95.41683,
+     "per_site": {
+      "Obwalden (CH)": 95.65,
+      "Graubünden 1 (CH)": 95.18367,
+      "Graubünden 2 (CH)": 95.73267,
+      "Lower Rhine (DE)": 83.944,
+      "Saxony (DE)": 89.218,
+      "Corsica (FR)": 82.68733,
+      "French Pyrenees (FR)": 88.94533,
+      "New Zealand (NZ)": 68.61767,
+      "Upper Silesia (PL)": 95.812,
+      "Borovnica (SI)": 97.45967,
+      "Ivančna Gorica (SI)": 97.639,
+      "Moravče (SI)": 96.887
+     }
+    }
+   },
+   "8 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 26.54917,
+     "seed_sd": 0.80915,
+     "site_median": 21.553,
+     "per_site": {
+      "Obwalden (CH)": 20.872,
+      "Graubünden 1 (CH)": 8.219,
+      "Graubünden 2 (CH)": 25.011,
+      "Lower Rhine (DE)": 9.974,
+      "Saxony (DE)": 35.34067,
+      "Corsica (FR)": 42.19133,
+      "French Pyrenees (FR)": 71.156,
+      "New Zealand (NZ)": 14.709,
+      "Upper Silesia (PL)": 10.312,
+      "Borovnica (SI)": 22.234,
+      "Ivančna Gorica (SI)": 8.46233,
+      "Moravče (SI)": 50.10867
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 89.87233,
+     "seed_sd": 0.12388,
+     "site_median": 94.39083,
+     "per_site": {
+      "Obwalden (CH)": 95.50033,
+      "Graubünden 1 (CH)": 95.23567,
+      "Graubünden 2 (CH)": 95.21267,
+      "Lower Rhine (DE)": 84.886,
+      "Saxony (DE)": 88.92867,
+      "Corsica (FR)": 83.75233,
+      "French Pyrenees (FR)": 84.83733,
+      "New Zealand (NZ)": 66.56333,
+      "Upper Silesia (PL)": 93.569,
+      "Borovnica (SI)": 96.66533,
+      "Ivančna Gorica (SI)": 96.89167,
+      "Moravče (SI)": 96.42567
+     }
+    }
+   },
+   "4 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 36.51369,
+     "seed_sd": 0.38147,
+     "site_median": 28.92383,
+     "per_site": {
+      "Obwalden (CH)": 28.474,
+      "Graubünden 1 (CH)": 15.27167,
+      "Graubünden 2 (CH)": 36.15733,
+      "Lower Rhine (DE)": 29.37367,
+      "Saxony (DE)": 60.10467,
+      "Corsica (FR)": 57.03033,
+      "French Pyrenees (FR)": 94.99,
+      "New Zealand (NZ)": 23.89167,
+      "Upper Silesia (PL)": 19.675,
+      "Borovnica (SI)": 33.054,
+      "Ivančna Gorica (SI)": 15.45233,
+      "Moravče (SI)": 24.68967
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 88.42858,
+     "seed_sd": 0.17378,
+     "site_median": 93.648,
+     "per_site": {
+      "Obwalden (CH)": 94.871,
+      "Graubünden 1 (CH)": 95.246,
+      "Graubünden 2 (CH)": 94.67633,
+      "Lower Rhine (DE)": 76.53267,
+      "Saxony (DE)": 89.48567,
+      "Corsica (FR)": 83.109,
+      "French Pyrenees (FR)": 80.854,
+      "New Zealand (NZ)": 64.71967,
+      "Upper Silesia (PL)": 92.61967,
+      "Borovnica (SI)": 96.445,
+      "Ivančna Gorica (SI)": 95.901,
+      "Moravče (SI)": 96.683
+     }
+    }
+   }
+  },
+  "ForPT, standard fine-tuning": {
+   "seeds": 3,
+   "points_per_s_native": 850448,
+   "points_per_s_native_with_raster": 634777,
+   "peak_gpu_memory_mb": 1151.4,
+   "native": {
+    "steep_rmse_cm": {
+     "mean": 13.64533,
+     "seed_sd": 1.88642,
+     "site_median": 10.13067,
+     "per_site": {
+      "Obwalden (CH)": 4.03233,
+      "Graubünden 1 (CH)": 4.46833,
+      "Graubünden 2 (CH)": 9.44133,
+      "Lower Rhine (DE)": 11.32,
+      "Saxony (DE)": 26.143,
+      "Corsica (FR)": 32.52867,
+      "French Pyrenees (FR)": 28.46533,
+      "New Zealand (NZ)": 21.619,
+      "Upper Silesia (PL)": 5.608,
+      "Borovnica (SI)": 10.82,
+      "Ivančna Gorica (SI)": 2.49767,
+      "Moravče (SI)": 6.80033
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 90.29664,
+     "seed_sd": 0.09781,
+     "site_median": 95.435,
+     "per_site": {
+      "Obwalden (CH)": 95.55433,
+      "Graubünden 1 (CH)": 95.31567,
+      "Graubünden 2 (CH)": 95.698,
+      "Lower Rhine (DE)": 82.57567,
+      "Saxony (DE)": 89.28533,
+      "Corsica (FR)": 82.63933,
+      "French Pyrenees (FR)": 88.71067,
+      "New Zealand (NZ)": 65.75933,
+      "Upper Silesia (PL)": 95.68533,
+      "Borovnica (SI)": 97.46067,
+      "Ivančna Gorica (SI)": 97.735,
+      "Moravče (SI)": 97.14033
+     }
+    }
+   },
+   "8 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 26.27592,
+     "seed_sd": 1.11719,
+     "site_median": 18.744,
+     "per_site": {
+      "Obwalden (CH)": 12.732,
+      "Graubünden 1 (CH)": 7.663,
+      "Graubünden 2 (CH)": 28.06867,
+      "Lower Rhine (DE)": 10.449,
+      "Saxony (DE)": 42.909,
+      "Corsica (FR)": 40.23833,
+      "French Pyrenees (FR)": 91.193,
+      "New Zealand (NZ)": 24.14933,
+      "Upper Silesia (PL)": 11.90367,
+      "Borovnica (SI)": 21.53867,
+      "Ivančna Gorica (SI)": 8.517,
+      "Moravče (SI)": 15.94933
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 89.16578,
+     "seed_sd": 0.22956,
+     "site_median": 93.8935,
+     "per_site": {
+      "Obwalden (CH)": 95.718,
+      "Graubünden 1 (CH)": 95.33633,
+      "Graubünden 2 (CH)": 94.99833,
+      "Lower Rhine (DE)": 81.824,
+      "Saxony (DE)": 88.22967,
+      "Corsica (FR)": 83.82567,
+      "French Pyrenees (FR)": 81.30533,
+      "New Zealand (NZ)": 64.993,
+      "Upper Silesia (PL)": 92.78867,
+      "Borovnica (SI)": 96.96633,
+      "Ivančna Gorica (SI)": 97.08733,
+      "Moravče (SI)": 96.91667
+     }
+    }
+   },
+   "4 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 60.25033,
+     "seed_sd": 2.70283,
+     "site_median": 30.78233,
+     "per_site": {
+      "Obwalden (CH)": 24.216,
+      "Graubünden 1 (CH)": 14.75267,
+      "Graubünden 2 (CH)": 54.95733,
+      "Lower Rhine (DE)": 32.99167,
+      "Saxony (DE)": 156.302,
+      "Corsica (FR)": 59.20033,
+      "French Pyrenees (FR)": 243.432,
+      "New Zealand (NZ)": 27.32933,
+      "Upper Silesia (PL)": 22.209,
+      "Borovnica (SI)": 44.93933,
+      "Ivančna Gorica (SI)": 14.10133,
+      "Moravče (SI)": 28.573
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 85.00814,
+     "seed_sd": 0.42301,
+     "site_median": 92.42483,
+     "per_site": {
+      "Obwalden (CH)": 95.241,
+      "Graubünden 1 (CH)": 95.336,
+      "Graubünden 2 (CH)": 92.574,
+      "Lower Rhine (DE)": 73.28033,
+      "Saxony (DE)": 75.13733,
+      "Corsica (FR)": 82.243,
+      "French Pyrenees (FR)": 64.56533,
+      "New Zealand (NZ)": 61.77067,
+      "Upper Silesia (PL)": 92.27567,
+      "Borovnica (SI)": 95.46233,
+      "Ivančna Gorica (SI)": 95.692,
+      "Moravče (SI)": 96.52
+     }
+    }
+   }
+  },
+  "MALiBU3D, sparse-augmented fine-tuning": {
+   "seeds": 3,
+   "points_per_s_native": 405148,
+   "points_per_s_native_with_raster": 348163,
+   "peak_gpu_memory_mb": 3791.5,
+   "native": {
+    "steep_rmse_cm": {
+     "mean": 15.25247,
+     "seed_sd": 1.73093,
+     "site_median": 10.4825,
+     "per_site": {
+      "Obwalden (CH)": 5.21467,
+      "Graubünden 1 (CH)": 3.399,
+      "Graubünden 2 (CH)": 12.22667,
+      "Lower Rhine (DE)": 17.12333,
+      "Saxony (DE)": 51.23867,
+      "Corsica (FR)": 27.964,
+      "French Pyrenees (FR)": 28.545,
+      "New Zealand (NZ)": 10.78533,
+      "Upper Silesia (PL)": 3.435,
+      "Borovnica (SI)": 10.17967,
+      "Ivančna Gorica (SI)": 6.246,
+      "Moravče (SI)": 6.67233
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 89.76233,
+     "seed_sd": 0.20799,
+     "site_median": 95.018,
+     "per_site": {
+      "Obwalden (CH)": 95.03367,
+      "Graubünden 1 (CH)": 95.397,
+      "Graubünden 2 (CH)": 95.00233,
+      "Lower Rhine (DE)": 79.72467,
+      "Saxony (DE)": 88.96267,
+      "Corsica (FR)": 82.793,
+      "French Pyrenees (FR)": 88.824,
+      "New Zealand (NZ)": 65.36067,
+      "Upper Silesia (PL)": 95.85067,
+      "Borovnica (SI)": 96.66167,
+      "Ivančna Gorica (SI)": 96.87433,
+      "Moravče (SI)": 96.66333
+     }
+    }
+   },
+   "8 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 26.15092,
+     "seed_sd": 1.07262,
+     "site_median": 18.85483,
+     "per_site": {
+      "Obwalden (CH)": 19.70367,
+      "Graubünden 1 (CH)": 7.38667,
+      "Graubünden 2 (CH)": 24.59067,
+      "Lower Rhine (DE)": 18.006,
+      "Saxony (DE)": 56.61833,
+      "Corsica (FR)": 45.142,
+      "French Pyrenees (FR)": 65.17067,
+      "New Zealand (NZ)": 16.587,
+      "Upper Silesia (PL)": 8.38,
+      "Borovnica (SI)": 24.20933,
+      "Ivančna Gorica (SI)": 10.39167,
+      "Moravče (SI)": 17.625
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 88.48931,
+     "seed_sd": 0.18617,
+     "site_median": 93.79783,
+     "per_site": {
+      "Obwalden (CH)": 94.615,
+      "Graubünden 1 (CH)": 95.33067,
+      "Graubünden 2 (CH)": 94.16433,
+      "Lower Rhine (DE)": 77.54167,
+      "Saxony (DE)": 88.66333,
+      "Corsica (FR)": 81.96133,
+      "French Pyrenees (FR)": 83.50033,
+      "New Zealand (NZ)": 64.70567,
+      "Upper Silesia (PL)": 93.43133,
+      "Borovnica (SI)": 95.771,
+      "Ivančna Gorica (SI)": 95.664,
+      "Moravče (SI)": 96.523
+     }
+    }
+   },
+   "4 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 37.71175,
+     "seed_sd": 0.40618,
+     "site_median": 32.446,
+     "per_site": {
+      "Obwalden (CH)": 28.32267,
+      "Graubünden 1 (CH)": 14.83067,
+      "Graubünden 2 (CH)": 38.04667,
+      "Lower Rhine (DE)": 45.11233,
+      "Saxony (DE)": 60.728,
+      "Corsica (FR)": 56.66,
+      "French Pyrenees (FR)": 83.88967,
+      "New Zealand (NZ)": 26.22567,
+      "Upper Silesia (PL)": 16.05367,
+      "Borovnica (SI)": 36.56933,
+      "Ivančna Gorica (SI)": 20.02867,
+      "Moravče (SI)": 26.07367
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 87.20192,
+     "seed_sd": 0.13067,
+     "site_median": 93.00367,
+     "per_site": {
+      "Obwalden (CH)": 93.99367,
+      "Graubünden 1 (CH)": 95.327,
+      "Graubünden 2 (CH)": 93.50533,
+      "Lower Rhine (DE)": 72.228,
+      "Saxony (DE)": 88.95167,
+      "Corsica (FR)": 80.97333,
+      "French Pyrenees (FR)": 78.48367,
+      "New Zealand (NZ)": 63.173,
+      "Upper Silesia (PL)": 92.502,
+      "Borovnica (SI)": 94.22067,
+      "Ivančna Gorica (SI)": 97.14167,
+      "Moravče (SI)": 95.923
+     }
+    }
+   }
+  },
+  "MALiBU3D, standard fine-tuning": {
+   "seeds": 3,
+   "points_per_s_native": 419483,
+   "points_per_s_native_with_raster": 359440,
+   "peak_gpu_memory_mb": 3791.5,
+   "native": {
+    "steep_rmse_cm": {
+     "mean": 13.86808,
+     "seed_sd": 1.38179,
+     "site_median": 10.4595,
+     "per_site": {
+      "Obwalden (CH)": 5.223,
+      "Graubünden 1 (CH)": 3.39267,
+      "Graubünden 2 (CH)": 11.95433,
+      "Lower Rhine (DE)": 13.65733,
+      "Saxony (DE)": 35.69433,
+      "Corsica (FR)": 31.13033,
+      "French Pyrenees (FR)": 27.42167,
+      "New Zealand (NZ)": 13.11233,
+      "Upper Silesia (PL)": 3.57333,
+      "Borovnica (SI)": 8.96467,
+      "Ivančna Gorica (SI)": 4.573,
+      "Moravče (SI)": 7.72
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 89.60342,
+     "seed_sd": 0.0984,
+     "site_median": 95.067,
+     "per_site": {
+      "Obwalden (CH)": 95.174,
+      "Graubünden 1 (CH)": 95.40267,
+      "Graubünden 2 (CH)": 94.96,
+      "Lower Rhine (DE)": 79.29667,
+      "Saxony (DE)": 90.019,
+      "Corsica (FR)": 82.00633,
+      "French Pyrenees (FR)": 87.86833,
+      "New Zealand (NZ)": 64.63567,
+      "Upper Silesia (PL)": 95.63967,
+      "Borovnica (SI)": 96.64667,
+      "Ivančna Gorica (SI)": 96.879,
+      "Moravče (SI)": 96.713
+     }
+    }
+   },
+   "8 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 26.46117,
+     "seed_sd": 2.92402,
+     "site_median": 20.99783,
+     "per_site": {
+      "Obwalden (CH)": 19.15,
+      "Graubünden 1 (CH)": 7.369,
+      "Graubünden 2 (CH)": 24.447,
+      "Lower Rhine (DE)": 20.17467,
+      "Saxony (DE)": 44.227,
+      "Corsica (FR)": 44.44,
+      "French Pyrenees (FR)": 68.15033,
+      "New Zealand (NZ)": 19.627,
+      "Upper Silesia (PL)": 10.59367,
+      "Borovnica (SI)": 27.95867,
+      "Ivančna Gorica (SI)": 9.57567,
+      "Moravče (SI)": 21.821
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 88.08397,
+     "seed_sd": 0.36652,
+     "site_median": 93.50217,
+     "per_site": {
+      "Obwalden (CH)": 94.21033,
+      "Graubünden 1 (CH)": 95.34167,
+      "Graubünden 2 (CH)": 93.962,
+      "Lower Rhine (DE)": 76.44967,
+      "Saxony (DE)": 89.00667,
+      "Corsica (FR)": 82.18367,
+      "French Pyrenees (FR)": 81.947,
+      "New Zealand (NZ)": 63.456,
+      "Upper Silesia (PL)": 93.04233,
+      "Borovnica (SI)": 95.271,
+      "Ivančna Gorica (SI)": 95.94733,
+      "Moravče (SI)": 96.19
+     }
+    }
+   },
+   "4 pts/m2": {
+    "steep_rmse_cm": {
+     "mean": 49.11381,
+     "seed_sd": 10.77207,
+     "site_median": 44.37167,
+     "per_site": {
+      "Obwalden (CH)": 40.54533,
+      "Graubünden 1 (CH)": 14.711,
+      "Graubünden 2 (CH)": 40.61133,
+      "Lower Rhine (DE)": 50.11633,
+      "Saxony (DE)": 61.30267,
+      "Corsica (FR)": 66.52033,
+      "French Pyrenees (FR)": 149.57267,
+      "New Zealand (NZ)": 27.13167,
+      "Upper Silesia (PL)": 17.96667,
+      "Borovnica (SI)": 49.43633,
+      "Ivančna Gorica (SI)": 23.31933,
+      "Moravče (SI)": 48.132
+     }
+    },
+    "steep_ground_iou_pct": {
+     "mean": 85.91325,
+     "seed_sd": 0.70409,
+     "site_median": 92.42633,
+     "per_site": {
+      "Obwalden (CH)": 93.302,
+      "Graubünden 1 (CH)": 95.341,
+      "Graubünden 2 (CH)": 93.018,
+      "Lower Rhine (DE)": 69.41033,
+      "Saxony (DE)": 88.60733,
+      "Corsica (FR)": 79.94567,
+      "French Pyrenees (FR)": 72.61067,
+      "New Zealand (NZ)": 61.10033,
+      "Upper Silesia (PL)": 91.83467,
+      "Borovnica (SI)": 93.194,
+      "Ivančna Gorica (SI)": 97.038,
+      "Moravče (SI)": 95.557
+     }
+    }
+   }
+  }
+ },
+ "tests": {
+  "OROS-JEPA-24 (sparse-augmented fine-tuning) vs ForPT (sparse-augmented fine-tuning), 4 pts/m2, steep_rmse_cm": {
+   "mean_gain": 4.75869,
+   "sites_better": 11,
+   "p_wilcoxon": 0.009277,
+   "p_holm_15_tests": 0.03418,
+   "p_holm_30_tests_both_lengths": 0.083496
+  },
+  "OROS-JEPA-24 (sparse-augmented fine-tuning) vs ForPT (sparse-augmented fine-tuning), 4 pts/m2, steep_ground_iou_pct": {
+   "mean_gain": 1.12619,
+   "sites_better": 10,
+   "p_wilcoxon": 0.004883,
+   "p_holm_15_tests": 0.029297,
+   "p_holm_30_tests_both_lengths": 0.068359
+  },
+  "OROS-JEPA-24 (sparse-augmented fine-tuning) vs MALiBU3D (sparse-augmented fine-tuning), 4 pts/m2, steep_rmse_cm": {
+   "mean_gain": 5.95675,
+   "sites_better": 10,
+   "p_wilcoxon": 0.003418,
+   "p_holm_15_tests": 0.027344,
+   "p_holm_30_tests_both_lengths": 0.061523
+  },
+  "OROS-JEPA-24 (sparse-augmented fine-tuning) vs MALiBU3D (sparse-augmented fine-tuning), 4 pts/m2, steep_ground_iou_pct": {
+   "mean_gain": 2.35286,
+   "sites_better": 11,
+   "p_wilcoxon": 0.006836,
+   "p_holm_15_tests": 0.03418,
+   "p_holm_30_tests_both_lengths": 0.082031
+  },
+  "OROS-JEPA-24 (sparse-augmented fine-tuning) vs ForPT (sparse-augmented fine-tuning), 8 pts/m2, steep_rmse_cm": {
+   "mean_gain": 5.12428,
+   "sites_better": 8,
+   "p_wilcoxon": 0.109863,
+   "p_holm_15_tests": 0.219727,
+   "p_holm_30_tests_both_lengths": 0.32959
+  },
+  "OROS-JEPA-24 (sparse-augmented fine-tuning) vs ForPT (sparse-augmented fine-tuning), 8 pts/m2, steep_ground_iou_pct": {
+   "mean_gain": 0.40792,
+   "sites_better": 9,
+   "p_wilcoxon": 0.17627,
+   "p_holm_15_tests": 0.219727,
+   "p_holm_30_tests_both_lengths": 0.352539
+  },
+  "OROS-JEPA-24 (sparse-augmented fine-tuning) vs MALiBU3D (sparse-augmented fine-tuning), 8 pts/m2, steep_rmse_cm": {
+   "mean_gain": 4.72603,
+   "sites_better": 10,
+   "p_wilcoxon": 0.002441,
+   "p_holm_15_tests": 0.024414,
+   "p_holm_30_tests_both_lengths": 0.048828
+  },
+  "OROS-JEPA-24 (sparse-augmented fine-tuning) vs MALiBU3D (sparse-augmented fine-tuning), 8 pts/m2, steep_ground_iou_pct": {
+   "mean_gain": 1.79094,
+   "sites_better": 12,
+   "p_wilcoxon": 0.000488,
+   "p_holm_15_tests": 0.007324,
+   "p_holm_30_tests_both_lengths": 0.014648
+  },
+  "OROS-JEPA-24 (frozen linear probe) vs ForPT (standard fine-tuning), 4 pts/m2, steep_rmse_cm": {
+   "mean_gain": 27.3405,
+   "sites_better": 10,
+   "p_wilcoxon": 0.003418,
+   "p_holm_15_tests": 0.027344,
+   "p_holm_30_tests_both_lengths": 0.061523
+  },
+  "OROS-JEPA-24 (frozen linear probe) vs MALiBU3D (standard fine-tuning), 4 pts/m2, steep_rmse_cm": {
+   "mean_gain": 16.20397,
+   "sites_better": 9,
+   "p_wilcoxon": 0.006836,
+   "p_holm_15_tests": 0.03418,
+   "p_holm_30_tests_both_lengths": 0.082031
+  },
+  "OROS-JEPA-24 (standard fine-tuning) vs ForPT (standard fine-tuning), 4 pts/m2, steep_ground_iou_pct": {
+   "mean_gain": 4.17975,
+   "sites_better": 11,
+   "p_wilcoxon": 0.000977,
+   "p_holm_15_tests": 0.013672,
+   "p_holm_30_tests_both_lengths": 0.027344
+  },
+  "OROS-JEPA-24 (standard fine-tuning) vs ForPT (standard fine-tuning), 4 pts/m2, steep_rmse_cm": {
+   "mean_gain": 28.06786,
+   "sites_better": 11,
+   "p_wilcoxon": 0.000977,
+   "p_holm_15_tests": 0.013672,
+   "p_holm_30_tests_both_lengths": 0.027344
+  },
+  "OROS-JEPA-24 (standard fine-tuning) vs MALiBU3D (standard fine-tuning), 4 pts/m2, steep_rmse_cm": {
+   "mean_gain": 16.93133,
+   "sites_better": 11,
+   "p_wilcoxon": 0.000977,
+   "p_holm_15_tests": 0.013672,
+   "p_holm_30_tests_both_lengths": 0.027344
+  },
+  "OROS-JEPA-24 (standard fine-tuning) vs MALiBU3D (standard fine-tuning), 4 pts/m2, steep_ground_iou_pct": {
+   "mean_gain": 3.27464,
+   "sites_better": 10,
+   "p_wilcoxon": 0.002441,
+   "p_holm_15_tests": 0.024414,
+   "p_holm_30_tests_both_lengths": 0.048828
+  },
+  "OROS-JEPA-24 (sparse-augmented fine-tuning) vs classical PMF filter, 4 pts/m2, steep_rmse_cm": {
+   "mean_gain": 101.218,
+   "sites_better": 11,
+   "p_wilcoxon": 0.001465,
+   "p_holm_15_tests": 0.016113,
+   "p_holm_30_tests_both_lengths": 0.033691
+  },
+  "OROS-JEPA-24 vs OROS-Proto-24 (sparse-augmented fine-tuning), 4 pts/m2, steep_rmse_cm": {
+   "mean_gain": 0.19364,
+   "sites_better": 5,
+   "p_wilcoxon": 0.733398
+  },
+  "OROS-JEPA-8 vs OROS-Proto-8 (sparse-augmented fine-tuning), 4 pts/m2, steep_rmse_cm": {
+   "mean_gain": -0.80875,
+   "sites_better": 4,
+   "p_wilcoxon": 0.233398
+  }
+ }
+}

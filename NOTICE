@@ -1,0 +1,12 @@
+OROS-3D
+Copyright 2026 Sansar Raj Meena, Ankit Singh, Athif Sayyaf, Saurabh Singh, Xiaochuan Tang
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This work builds on third-party software and weights, used under the MIT License:
+
+- ForPT (https://github.com/prs-eth/ForPT), Copyright (c) 2026 Photogrammetry and Remote Sensing Lab.
+  The OROS-3D checkpoint was initialised from the ForPT pretrained weights, and the training code
+  extends ForPT classes. Licence text: third_party/ForPT_LICENSE.txt
+- MALiBU3D / Pointcept, Copyright (c) 2023 Pointcept, Copyright (c) 2026 The MALiBU3D authors.
+  Used as a comparison method. Licence text: third_party/MALiBU3D_LICENSE.txt

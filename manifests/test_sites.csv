@@ -1,0 +1,49 @@
+label,tile,place,lon,lat,n,steep_n,steep_pct
+CH_Bernese_Oberland_C1,swisssurface3d_2020_2655-1189,Switzerland / Obwalden,8.166,46.854,143700,5366,3.73
+CH_Bernese_Oberland_C1,swisssurface3d_2020_2655-1188,Switzerland / Obwalden,8.166,46.845,139906,1031,0.74
+CH_Bernese_Oberland_C1,swisssurface3d_2020_2654-1189,Switzerland / Obwalden,8.153,46.854,315984,115167,36.45
+CH_Bernese_Oberland_C1,swisssurface3d_2020_2654-1188,Switzerland / Obwalden,8.153,46.845,407891,2478,0.61
+CH_Graubuenden_South_C1,swisssurface3d_2020_2739-1163,Switzerland / Graubünden,9.26,46.608,193181,35719,18.49
+CH_Graubuenden_South_C1,swisssurface3d_2020_2739-1164,Switzerland / Graubünden,9.26,46.617,174090,24702,14.19
+CH_Graubuenden_South_C1,swisssurface3d_2020_2739-1165,Switzerland / Graubünden,9.26,46.626,170911,44198,25.86
+CH_Graubuenden_South_C1,swisssurface3d_2020_2739-1167,Switzerland / Graubünden,9.261,46.644,171784,53596,31.2
+CH_Graubuenden_South_C2,swisssurface3d_2020_2750-1166,Switzerland / Graubünden,9.404,46.633,288687,185219,64.16
+CH_Graubuenden_South_C2,swisssurface3d_2020_2751-1165,Switzerland / Graubünden,9.417,46.624,289183,167330,57.86
+CH_Graubuenden_South_C2,swisssurface3d_2020_2749-1166,Switzerland / Graubünden,9.391,46.633,290946,198160,68.11
+CH_Graubuenden_South_C2,swisssurface3d_2020_2749-1167,Switzerland / Graubünden,9.391,46.642,197588,8397,4.25
+SI_JulianAlps_GURS_C1,GKOT_449_85,Slovenia / Borovnica,14.349,45.907,343603,28330,8.24
+SI_JulianAlps_GURS_C1,GKOT_448_85,Slovenia / Vrhnika,14.336,45.907,309771,158725,51.24
+SI_JulianAlps_GURS_C1,GKOT_450_85,Slovenia / Borovnica,14.362,45.908,311556,91753,29.45
+SI_JulianAlps_GURS_C1,GKOT_447_85,Slovenia / Vrhnika,14.323,45.907,297766,156199,52.46
+SI_JulianAlps_GURS_C2,GKOT_488_89,Slovenia / Ivancna Gorica,14.852,45.945,241025,0,0.0
+SI_JulianAlps_GURS_C2,GKOT_488_90,Slovenia / Ivancna Gorica,14.852,45.954,275290,2421,0.88
+SI_JulianAlps_GURS_C2,GKOT_488_91,Slovenia / Ivancna Gorica,14.852,45.963,322051,38284,11.89
+SI_JulianAlps_GURS_C2,GKOT_488_92,Slovenia / Ivancna Gorica,14.852,45.972,316585,2747,0.87
+SI_JulianAlps_GURS_C3,GKOT_475_111,Slovenia / Moravce,14.683,46.143,304138,12298,4.04
+SI_JulianAlps_GURS_C3,GKOT_476_111,Slovenia / Moravce,14.696,46.143,299866,16104,5.37
+SI_JulianAlps_GURS_C3,GKOT_477_111,Slovenia / Moravce,14.709,46.143,334904,8748,2.61
+SI_JulianAlps_GURS_C3,GKOT_475_110,Slovenia / Moravce,14.683,46.134,260000,14698,5.65
+FR_Pyrenees_East_Ariege_EXT,LHD_FXX_0524_6219_PTS_LAMB93_IGN69,France / Haute-Garonne,0.848,43.044,255135,36899,14.46
+FR_Pyrenees_East_Ariege_EXT,LHD_FXX_0593_6202_PTS_LAMB93_IGN69,France / Ariège,1.697,42.905,419815,358494,85.39
+FR_Pyrenees_East_Ariege_EXT,LHD_FXX_0603_6195_PTS_LAMB93_IGN69,France / Ariège,1.821,42.843,735862,495745,67.37
+FR_Pyrenees_East_Ariege_EXT,LHD_FXX_0613_6203_PTS_LAMB93_IGN69,France / Ariège,1.942,42.917,640016,72140,11.27
+FR_Corse_Mountains_EXT,LHD_FXX_1163_6157_PTS_LAMB93_IGN78,France / Corse-du-Sud,8.622,42.36,906532,422025,46.55
+FR_Corse_Mountains_EXT,LHD_FXX_1177_6136_PTS_LAMB93_IGN78,France / Corse-du-Sud,8.773,42.163,466357,157268,33.72
+FR_Corse_Mountains_EXT,LHD_FXX_1186_6171_PTS_LAMB93_IGN78,France / Haute-Corse,8.913,42.47,618875,416673,67.33
+FR_Corse_Mountains_EXT,LHD_FXX_1194_6181_PTS_LAMB93_IGN78,France / Haute-Corse,9.019,42.555,825419,807965,97.89
+DE_Saxony_GeoSN_EXT,lsc_33278_5592_2_sn.copc.laz,Germany / Thüringen,11.887,50.447,139719,0,0.0
+DE_Saxony_GeoSN_EXT,lsc_33290_5586_2_sn.copc.laz,Germany / Sachsen,12.059,50.398,195871,35451,18.1
+DE_Saxony_GeoSN_EXT,lsc_33300_5606_2_sn.copc.laz,Germany / Sachsen,12.189,50.581,269282,11685,4.34
+DE_Saxony_GeoSN_EXT,lsc_33306_5700_2_sn.copc.laz,Germany / Sachsen,12.224,51.427,134949,0,0.0
+DE_NRW_OpenGeodata_EXT,3dm_32_280_5652_1_nw.laz,Netherlands / Limburg,5.873,50.982,194166,805,0.41
+DE_NRW_OpenGeodata_EXT,3dm_32_299_5682_1_nw.laz,Germany / Nordrhein-Westfalen,6.126,51.259,270953,1166,0.43
+DE_NRW_OpenGeodata_EXT,3dm_32_306_5712_1_nw.laz,Germany / Nordrhein-Westfalen,6.21,51.53,366217,329,0.09
+DE_NRW_OpenGeodata_EXT,3dm_32_313_5704_1_nw.laz,Germany / Nordrhein-Westfalen,6.315,51.461,309731,2741,0.88
+PL_GUGiK_Carpathians_EXT,67266_788997_6.129.27.21.2.copc.laz,Poland / Silesian,18.69,50.227,473736,2,0.0
+PL_GUGiK_Carpathians_EXT,67266_789063_6.129.26.01.1.laz,Poland / Silesian,18.568,50.262,449402,17845,3.97
+PL_GUGiK_Carpathians_EXT,67266_789129_6.130.27.18.3.copc.laz,Poland / Silesian,18.724,50.275,543549,35946,6.61
+PL_GUGiK_Carpathians_EXT,67266_789189_6.130.26.07.4.laz,Poland / Silesian,18.601,50.294,457828,0,0.0
+OT_NewZealand_Alpine_Kaikoura_EXT,AF2015_C_BT22_15195_52980.laz,New Zealand / West Coast,172.024,-42.464,214843,54,0.03
+OT_NewZealand_Alpine_Kaikoura_EXT,CL2_BT27_2016_1000_4225.laz,New Zealand / Canterbury,173.58,-42.414,220632,9128,4.14
+OT_NewZealand_Alpine_Kaikoura_EXT,CL3_AY31_2016_1000_4023.laz,New Zealand / Auckland,174.589,-36.228,125554,3201,2.55
+OT_NewZealand_Alpine_Kaikoura_EXT,CL3_AZ30_2016_1000_3608.laz,New Zealand / Auckland,174.247,-36.531,98647,36384,36.88

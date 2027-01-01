@@ -1,0 +1,249 @@
+{
+ "n_tiles": 24,
+ "n_train_patches": 240,
+ "n_val_patches": 48,
+ "min_dist_to_any_heldout_catchment_km": 5.0,
+ "dataset_sha256": "af600ba92fb716c7c0841cb4deeae3ec766fd0726359e2a1b3161a697c880f87",
+ "tiles": [
+  {
+   "split": "train",
+   "region": "SI_JulianAlps_GURS",
+   "tile_id": "GKOT_445_90",
+   "stratum": "fan_mixed",
+   "density": 21.1,
+   "slope_p90_deg": 33.0,
+   "min_dist_to_heldout_km": 5.0,
+   "n_patches": 12
+  },
+  {
+   "split": "train",
+   "region": "SI_JulianAlps_GURS",
+   "tile_id": "GKOT_457_125",
+   "stratum": "fan_mixed",
+   "density": 23.9,
+   "slope_p90_deg": 9.4,
+   "min_dist_to_heldout_km": 22.02,
+   "n_patches": 12
+  },
+  {
+   "split": "train",
+   "region": "FR_IGN_S3",
+   "tile_id": "LHD_FXX_0198_6845_PTS_C_LAMB93_IGN69",
+   "stratum": "fan_mixed",
+   "density": 21.6,
+   "slope_p90_deg": 6.5,
+   "min_dist_to_heldout_km": 705.8,
+   "n_patches": 12
+  },
+  {
+   "split": "train",
+   "region": "SI_JulianAlps_GURS",
+   "tile_id": "GKOT_434_98",
+   "stratum": "fan_mixed",
+   "density": 18.7,
+   "slope_p90_deg": 33.0,
+   "min_dist_to_heldout_km": 17.69,
+   "n_patches": 12
+  },
+  {
+   "split": "train",
+   "region": "CH_Graubuenden_North",
+   "tile_id": "swisssurface3d_2017_2744-1206",
+   "stratum": "steep_forest",
+   "density": 34.4,
+   "slope_p90_deg": 44.4,
+   "min_dist_to_heldout_km": 38.33,
+   "n_patches": 12
+  },
+  {
+   "split": "train",
+   "region": "CH_Ticino_Alps",
+   "tile_id": "swisssurface3d_2019_2682-1120",
+   "stratum": "fan_mixed",
+   "density": 23.4,
+   "slope_p90_deg": 43.8,
+   "min_dist_to_heldout_km": 71.4,
+   "n_patches": 12
+  },
+  {
+   "split": "train",
+   "region": "FR_IGN_S3",
+   "tile_id": "LHD_FXX_0344_6244_PTS_C_LAMB93_IGN69",
+   "stratum": "steep_rock_channel",
+   "density": 32.6,
+   "slope_p90_deg": 46.7,
+   "min_dist_to_heldout_km": 181.73,
+   "n_patches": 12
+  },
+  {
+   "split": "train",
+   "region": "FR_IGN_S3",
+   "tile_id": "LHD_FXX_0221_6864_PTS_C_LAMB93_IGN69",
+   "stratum": "fan_mixed",
+   "density": 23.6,
+   "slope_p90_deg": 4.2,
+   "min_dist_to_heldout_km": 712.62,
+   "n_patches": 12
+  },
+  {
+   "split": "train",
+   "region": "CH_Graubuenden_North",
+   "tile_id": "swisssurface3d_2017_2728-1195",
+   "stratum": "steep_forest",
+   "density": 38.5,
+   "slope_p90_deg": 37.5,
+   "min_dist_to_heldout_km": 30.08,
+   "n_patches": 12
+  },
+  {
+   "split": "train",
+   "region": "FR_IGN_S3",
+   "tile_id": "LHD_FXX_0227_6849_PTS_C_LAMB93_IGN69",
+   "stratum": "steep_forest",
+   "density": 31.7,
+   "slope_p90_deg": 27.6,
+   "min_dist_to_heldout_km": 696.5,
+   "n_patches": 12
+  },
+  {
+   "split": "train",
+   "region": "FR_IGN_S3",
+   "tile_id": "LHD_FXX_0336_6258_PTS_C_LAMB93_IGN69",
+   "stratum": "steep_forest",
+   "density": 38.0,
+   "slope_p90_deg": 30.4,
+   "min_dist_to_heldout_km": 192.0,
+   "n_patches": 12
+  },
+  {
+   "split": "train",
+   "region": "CH_Ticino_Alps",
+   "tile_id": "swisssurface3d_2019_2689-1119",
+   "stratum": "steep_forest",
+   "density": 33.1,
+   "slope_p90_deg": 44.1,
+   "min_dist_to_heldout_km": 66.6,
+   "n_patches": 12
+  },
+  {
+   "split": "train",
+   "region": "CH_Graubuenden_South",
+   "tile_id": "swisssurface3d_2020_2732-1139",
+   "stratum": "steep_rock_channel",
+   "density": 15.7,
+   "slope_p90_deg": 56.6,
+   "min_dist_to_heldout_km": 25.0,
+   "n_patches": 12
+  },
+  {
+   "split": "train",
+   "region": "FR_IGN_S3",
+   "tile_id": "LHD_FXX_0340_6261_PTS_C_LAMB93_IGN69",
+   "stratum": "fan_mixed",
+   "density": 27.6,
+   "slope_p90_deg": 20.8,
+   "min_dist_to_heldout_km": 188.73,
+   "n_patches": 12
+  },
+  {
+   "split": "train",
+   "region": "CH_Ticino_Alps",
+   "tile_id": "swisssurface3d_2019_2686-1124",
+   "stratum": "steep_rock_channel",
+   "density": 13.2,
+   "slope_p90_deg": 52.9,
+   "min_dist_to_heldout_km": 65.8,
+   "n_patches": 12
+  },
+  {
+   "split": "train",
+   "region": "CH_Graubuenden_North",
+   "tile_id": "swisssurface3d_2017_2729-1207",
+   "stratum": "steep_forest",
+   "density": 33.7,
+   "slope_p90_deg": 48.7,
+   "min_dist_to_heldout_km": 41.23,
+   "n_patches": 12
+  },
+  {
+   "split": "train",
+   "region": "CH_Graubuenden_North",
+   "tile_id": "swisssurface3d_2017_2731-1212",
+   "stratum": "steep_rock_channel",
+   "density": 17.9,
+   "slope_p90_deg": 51.1,
+   "min_dist_to_heldout_km": 45.71,
+   "n_patches": 12
+  },
+  {
+   "split": "train",
+   "region": "CH_Valais_East_Mattertal",
+   "tile_id": "swisssurface3d_2021_2619-1131",
+   "stratum": "steep_forest",
+   "density": 31.5,
+   "slope_p90_deg": 40.3,
+   "min_dist_to_heldout_km": 66.04,
+   "n_patches": 12
+  },
+  {
+   "split": "train",
+   "region": "SI_JulianAlps_GURS",
+   "tile_id": "GKOT_485_128",
+   "stratum": "steep_forest",
+   "density": 40.9,
+   "slope_p90_deg": 35.8,
+   "min_dist_to_heldout_km": 18.79,
+   "n_patches": 12
+  },
+  {
+   "split": "train",
+   "region": "CH_Graubuenden_North",
+   "tile_id": "swisssurface3d_2017_2738-1197",
+   "stratum": "steep_rock_channel",
+   "density": 32.7,
+   "slope_p90_deg": 45.5,
+   "min_dist_to_heldout_km": 30.02,
+   "n_patches": 12
+  },
+  {
+   "split": "val",
+   "region": "CH_Ticino_Alps",
+   "tile_id": "swisssurface3d_2019_2692-1122",
+   "stratum": "steep_forest",
+   "density": 35.3,
+   "slope_p90_deg": 46.3,
+   "min_dist_to_heldout_km": 62.37,
+   "n_patches": 12
+  },
+  {
+   "split": "val",
+   "region": "FR_IGN_S3",
+   "tile_id": "LHD_FXX_0340_6235_PTS_C_LAMB93_IGN69",
+   "stratum": "steep_forest",
+   "density": 44.8,
+   "slope_p90_deg": 40.8,
+   "min_dist_to_heldout_km": 184.69,
+   "n_patches": 12
+  },
+  {
+   "split": "val",
+   "region": "CH_Graubuenden_South",
+   "tile_id": "swisssurface3d_2020_2733-1116",
+   "stratum": "fan_mixed",
+   "density": 31.0,
+   "slope_p90_deg": 57.2,
+   "min_dist_to_heldout_km": 47.38,
+   "n_patches": 12
+  },
+  {
+   "split": "val",
+   "region": "SI_JulianAlps_GURS",
+   "tile_id": "GKOT_433_93",
+   "stratum": "fan_mixed",
+   "density": 22.5,
+   "slope_p90_deg": 34.3,
+   "min_dist_to_heldout_km": 15.26,
+   "n_patches": 12
+  }
+ ]
+}
